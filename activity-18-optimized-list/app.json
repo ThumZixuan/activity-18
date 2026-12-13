@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Activity 18: Optimized List",
+    "slug": "activity-18-optimized-list",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.telebort.activity18"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.telebort.activity18"
+    },
+    "web": {}
+  }
+}
